@@ -8,7 +8,7 @@
     per-servo joint config (EEPROM homing offsets / travel limits / PID) and the
     ros2_control hardware block for the real arm.
   </description>
-  <maintainer email="maintainer@example.com">Chen Bin</maintainer>
+  <maintainer email="maintainer@example.com">Teo Yu Dong</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

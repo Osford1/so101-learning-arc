@@ -250,5 +250,5 @@ Nothing third-party is vendored here; the stack is used through its published in
 - *Robot Learning: A Tutorial* ([arXiv:2510.12403](https://arxiv.org/abs/2510.12403)) — the source of
   the Code 1–6 reading order and the HIL-SERL recipe.
 
-**Written by Chen Bin** — Mechatronics B.S. (University of Melbourne), master's student in
+**Written by Teo Yu Dong** — Mechatronics B.S. (University of Melbourne), master's student in
 Mechatronics at Tsinghua University, working on precision motion control.

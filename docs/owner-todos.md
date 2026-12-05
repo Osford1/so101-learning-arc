@@ -55,7 +55,7 @@ networking DDS trap real. The technical content is unchanged.
 in, on top of instructor-provided skeleton code. Dropped by default.
 
 **The licence is MIT, not the Apache-2.0 the plan recommended.** The house style for this publish
-set fixes `LICENSE` at MIT with `Copyright (c) 2026 Chen Bin`, and `package.xml` matches. Nothing
+set fixes `LICENSE` at MIT with `Copyright (c) 2026 Teo Yu Dong`, and `package.xml` matches. Nothing
 in this repository is a derived library, so the ROS 2 ecosystem's Apache-2.0 norm is not binding
 here. If this ever absorbs upstream ROS code, revisit the choice.
 
