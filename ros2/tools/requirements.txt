@@ -1,0 +1,11 @@
+# Python dependencies of the probes in this folder, from their imports.
+#
+# pyserial: bus_health.py, collision_check.py, servo_bus_ping.py, servo_regs.py
+pyserial
+#
+# Not listed here on purpose:
+# - lerobot (scan_servo_bus.py, read_servo_ticks.py): install it as described in
+#   docs/windows-env-setup.md, because pip's default torch is a CPU build.
+# - rclpy, control_msgs, sensor_msgs, trajectory_msgs (jog_one_joint.py, move_arm.py):
+#   these come from ROS 2 Jazzy, not from pip. Source the ROS workspace first.
+# - joint_state_snapshot.py and lerobot_calib_to_ros_joints.py use the standard library only.

@@ -45,6 +45,7 @@ ros2/
 ├── calib/                           drop folder for a LeRobot calibration file. Empty on purpose.
 ├── windows/                         install-usbipd.ps1, attach-arm.ps1 (run as Administrator)
 ├── tools/                           ten python probes: bus health, registers, jogging, ticks
+│                                    (pip deps in tools/requirements.txt)
 ├── wsl/                             the scripts I still run: install, build, mock, attach, diagnose
 └── ws_src/so101_local/              the local package overlay: package.xml, URDF block, controller config
 ```
